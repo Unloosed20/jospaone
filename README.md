@@ -15,3 +15,12 @@ Under development.
 - PostgreSQL
 - Maven
 - Git
+
+## Project Goals
+
+- Manage products and categories.
+- Track inventory movements.
+- Register sales and update stock automatically.
+- Manage suppliers.
+- Generate sales and inventory reports.
+- Implement role-based access control.
